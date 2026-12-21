@@ -38,12 +38,12 @@
 
 ###
 
-<div data-importer="socials" align="left">
-  <a href="www.linkedin.com/in/otavio-augusto-de-lima-medeiros" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+<div align="left">
+  <a href="https://www.linkedin.com/in/otavio-augusto-de-lima-medeiros" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="otavioaugustodelimamedeiros@gmail.com" target="_blank">
-    <img src="https://linkedin.com/in/otavio-augusto-de-lima-medeiros" width="52" height="40" alt="gmail logo"  />
+  <a href="mailto:otavioaugustodelimamedeiros@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
 
