@@ -8,7 +8,7 @@
 
 ###
 
-<h5 data-importer="text" align="left">Desenvolvedor em formação, interessado em tecnologia, desenvolvimento back-end, dados e inteligência artificial.</h5>
+<h5 data-importer="text" align="left">Estudante de ADS em formação, interessado em tecnologia, desenvolvimento back-end, dados e inteligência artificial.</h5>
 
 ###
 
@@ -42,7 +42,7 @@
   <a href="https://www.linkedin.com/in/otavio-augusto-de-lima-medeiros" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:otavioaugustodelimamedeiros@gmail.com">
+  <a href="gmail:otavioaugustodelimamedeiros@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
